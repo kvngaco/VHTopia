@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#121A2A"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E6EDF3"/>
+      <stop offset="0.5" stop-color="#8794A0"/>
+      <stop offset="1" stop-color="#F3F6FA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <g transform="translate(130,320)">
+    <rect x="0" y="130" width="940" height="170" rx="85" fill="url(#steel)"/>
+    <rect x="60" y="175" width="820" height="80" rx="40" fill="rgba(0,0,0,0.08)"/>
+
+    <circle cx="680" cy="215" r="130" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="680" cy="215" r="92" fill="none" stroke="#001F3F" stroke-width="6" stroke-dasharray="10 10"/>
+
+    <path d="M680 130v170" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+    <path d="M595 215h170" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+
+    <text x="0" y="-20" fill="rgba(255,255,255,0.60)" font-family="Inter, system-ui, -apple-system" font-size="18" letter-spacing="0.18em">SOLDADURA ORBITAL</text>
+    <text x="0" y="10" fill="rgba(255,255,255,0.40)" font-family="ui-monospace, SFMono-Regular, Menlo" font-size="14" letter-spacing="0.12em">TUBO SANITARIO / CONTROL DE PARÁMETROS</text>
+  </g>
+</svg>

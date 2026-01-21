@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A101C"/>
+      <stop offset="1" stop-color="#141C2C"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D8E0E7"/>
+      <stop offset="0.5" stop-color="#7E8A95"/>
+      <stop offset="1" stop-color="#E6EDF3"/>
+    </linearGradient>
+    <radialGradient id="heat" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#001F3F" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#001F3F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <g transform="translate(120,360)">
+    <rect x="0" y="120" width="960" height="180" rx="90" fill="url(#steel)"/>
+    <rect x="80" y="175" width="800" height="70" rx="35" fill="rgba(0,0,0,0.10)"/>
+
+    <path d="M480 120v180" stroke="#001F3F" stroke-width="6" stroke-dasharray="12 10"/>
+    <path d="M450 208h60" stroke="rgba(255,255,255,0.40)" stroke-width="2"/>
+
+    <circle cx="480" cy="210" r="140" fill="url(#heat)"/>
+
+    <text x="0" y="-20" fill="rgba(255,255,255,0.60)" font-family="Inter, system-ui, -apple-system" font-size="18" letter-spacing="0.18em">TIG</text>
+    <text x="0" y="10" fill="rgba(255,255,255,0.40)" font-family="ui-monospace, SFMono-Regular, Menlo" font-size="14" letter-spacing="0.12em">PENETRACIÓN COMPLETA / INSPECCIÓN</text>
+  </g>
+</svg>

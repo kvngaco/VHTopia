@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1115"/>
+      <stop offset="1" stop-color="#1B2230"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D0D7DE"/>
+      <stop offset="0.5" stop-color="#8A97A3"/>
+      <stop offset="1" stop-color="#E0E6EC"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+
+  <g transform="translate(90,230)">
+    <rect x="0" y="120" width="820" height="160" rx="80" fill="url(#steel)"/>
+    <rect x="710" y="60" width="260" height="280" rx="140" fill="url(#steel)"/>
+
+    <path d="M450 120v160" stroke="#001F3F" stroke-width="6" stroke-dasharray="12 10"/>
+
+    <g filter="url(#glow)">
+      <circle cx="450" cy="200" r="58" fill="none" stroke="rgba(255,255,255,0.30)" stroke-width="2"/>
+      <path d="M415 200h70" stroke="#FFFFFF" stroke-width="2" opacity="0.55"/>
+      <path d="M450 165v70" stroke="#FFFFFF" stroke-width="2" opacity="0.55"/>
+      <circle cx="450" cy="200" r="8" fill="#001F3F"/>
+    </g>
+
+    <path d="M870 205c60-60 140-80 210-60" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+    <circle cx="1085" cy="145" r="6" fill="rgba(255,255,255,0.6)"/>
+
+    <text x="0" y="-20" fill="rgba(255,255,255,0.60)" font-family="Inter, system-ui, -apple-system" font-size="18" letter-spacing="0.18em">INSPECCIÓN VISUAL 100%</text>
+    <text x="0" y="10" fill="rgba(255,255,255,0.40)" font-family="ui-monospace, SFMono-Regular, Menlo" font-size="14" letter-spacing="0.12em">REGISTRO POR SPOOL / CHECKLIST / LIBERACIÓN</text>
+  </g>
+</svg>
